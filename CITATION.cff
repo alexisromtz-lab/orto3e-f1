@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "Si usas este corte, cita la release v1.0.0 y el DOI de Zenodo."
+title: "H_ORTO_3E — F1 en corpus emparejado: φ frente a relevo de puentes y falsación de dos identidades de dirección"
+abstract: >-
+  Corte técnico cerrado sobre H_ORTO_3E con el corpus emparejado wheels_29 en
+  el mismo snapshot. F1 (relevo de puentes frente a φ) se evalúa con 29/29
+  wheels medidos y verificados contra grafos_29.json: deferred n=10,
+  ρ(φ, relay_rate) = −0.2671, p_perm = 0.4466; pooled n=19, ρ = −0.2448,
+  p_perm = 0.3074; con umbral |ρ| >= 0.65 el falsador no se dispara (no es
+  prueba de independencia). Empalme exacto con a286029 en los 4 paquetes
+  comunes: 473 puentes, 15 puentes-relevo y 384 enlaces idénticos. Se
+  falsan c2_implies_forward_only y r_implies_terminal en 5/29 paquetes
+  (anthropic, dagster, huggingface_hub, mlflow, pinecone; reparto 29
+  forward-only / 7 return-only / 2 both de 38 relevos). Trabajo abierto, no
+  parte de las afirmaciones principales: H_RELEVO_OBS (ρ=+0.785, post-hoc,
+  n=10) y H_RELEVO_DIRECCION (condición estructural pendiente). Código
+  GPL-3.0-or-later; nota, datos y salida CC BY 4.0.
+authors:
+  - family-names: "Román Martínez"
+    given-names: "José Alexis"
+    affiliation: "Platino Labs"
+    orcid: "https://orcid.org/0009-0001-9116-075X"
+    email: "alexis_romtz@hotmail.com"
+type: software
+license: "CC-BY-4.0"
+repository-code: "https://github.com/alexisromtz-lab/orto3e-f1"
+keywords:
+  - dependency graphs
+  - strong bridges
+  - relay rate
+  - falsification
+  - paired corpus
+  - Python packaging
+  - SCC spectrum
+  - reproducibility
+version: 1.0.0
+date-released: "2026-12-22"

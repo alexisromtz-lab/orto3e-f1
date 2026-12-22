@@ -1,0 +1,1276 @@
+{
+  "schema": "f1-puentes-phi/2",
+  "snapshot": "wheels_29/extracted (fase_py v0.4.0 sha256 52585d9f...)",
+  "meta_relevo": {
+    "schema": "relevo-wheels/1",
+    "fecha": "2026-12-22",
+    "snapshot": "wheels_29/extracted",
+    "wheels_dir": "/private/tmp/commandcode-503/-Users-marlene/b87d0a3e-935e-4545-8675-073a438aa706/scratchpad/wheels_29/extracted",
+    "ref": "/Users/marlene/lanzamiento-corpus/investigacion-mapa-fases-29/grafos_29.json",
+    "ref_sha256": "9f8f687e5e9a39ececfa76fdde50f842f6097f25a2f6de01749445e4fd176033",
+    "herramienta_fase_py": {
+      "path": "/Users/marlene/alexisromtz-lab/tools/fase_py.py",
+      "sha256": "52585d9f143509c9c901d2300a55e0b47aac32f5080e68a5c96d9a3017d90152",
+      "tag": "v0.4.0"
+    },
+    "nota": "safe_lost: wrapper local exacto solo cuando cs vacio (SCC mayor=emptyset); se inyecta en proceso y no modifica modulos congelados",
+    "nota_links": "links/relay_links siguen analisis_familias.fam_stats: enlaces = pares (a,b) de puentes donde v(a)=u(b); relay_links = enlaces con al menos un extremo no terminal (C2_size>0)"
+  },
+  "fuentes_sha256": {
+    "relevo_wheels_29.json": "d6a19dd3cce09b8a0fcc9256c5ebbbd545532724602b7a876f5bd82d487b3533",
+    "resultado_orto_3e.json": "3ba45ea171e2d5026af0e74e48c76ee27df92068ef4bdb5caf4e7bb957ec7877"
+  },
+  "definicion_relay_rate": "relay_links / links (criterio analisis_familias.fam_stats)",
+  "n_wheels_con_relevo_medido": 29,
+  "n_estimables": 19,
+  "n_estimables_deferred": 10,
+  "n_estimables_type": 9,
+  "n_estimables_ninguna": 0,
+  "n_paquetes_sin_enlaces": 2,
+  "umbral_abs_rho": 0.65,
+  "prueba_principal_deferred": {
+    "n": 10,
+    "rho_phi_relevo_rate": -0.26709822802600947,
+    "falsador_dispara": false,
+    "p_perm_2colas": 0.44658553414465857,
+    "n_permutaciones": 100000,
+    "seed": 20261222
+  },
+  "prueba_pooled_estimables": {
+    "n": 19,
+    "rho_phi_relevo_rate": -0.2447938070121176,
+    "falsador_dispara": false,
+    "p_perm_2colas": 0.3074269257307427,
+    "n_permutaciones": 100000,
+    "seed": 20261222
+  },
+  "prueba_secundaria_puentes_deferred": {
+    "n": 10,
+    "rho_phi_relay_rate_puentes": -0.3355849531608837
+  },
+  "prueba_secundaria_puentes_pooled": {
+    "n": 19,
+    "rho_phi_relay_rate_puentes": -0.17456607549224779
+  },
+  "correlaciones_deferred": {
+    "rho_core": -0.2807955730529843,
+    "rho_FG_share": -0.1849141578641604,
+    "rho_FR_share": 0.07510676161988109,
+    "rho_cycles_rt_L2_L4": 0.6691329671589406,
+    "rho_runtime_cycles_density": 0.4369847948793081,
+    "rho_delta_obs_jaccard": 0.7852070532987567
+  },
+  "correlaciones_pooled": {
+    "rho_core": -0.24680031362697102,
+    "rho_FG_share": -0.2187092210190231,
+    "rho_FR_share": -0.09959431881428264,
+    "rho_cycles_rt_L2_L4": 0.15616814921620736,
+    "rho_runtime_cycles_density": -0.023712933051019677,
+    "rho_delta_obs_jaccard": 0.034093887463783924
+  },
+  "paquetes_estimables": [
+    {
+      "id": "aiohttp",
+      "version": "3.14.5",
+      "N": 54,
+      "E_all": 311,
+      "dom": "deferred",
+      "phi": 0.9169811320754717,
+      "core": 0.6190476190476191,
+      "delta_phi_core": 0.29793351302785265,
+      "delta_obs_jaccard": 0.09324758842443726,
+      "FG_share": 0.043478260869565216,
+      "FR_share": 0.9138576779026217,
+      "cycles_rt_L2_L4": 23,
+      "runtime_cycles_density": 0.42592592592592593,
+      "links": 3,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 12,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "forward_only": 7,
+        "both": 1,
+        "return_only": 4
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "anthropic",
+      "version": "2.15.0",
+      "N": 3209,
+      "E_all": 10912,
+      "dom": "type",
+      "phi": 0.0,
+      "core": 0.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": 0.0,
+      "FR_share": 0.7978723404255319,
+      "cycles_rt_L2_L4": 19,
+      "runtime_cycles_density": 0.005920847616079776,
+      "links": 587,
+      "relay_links": 67,
+      "relay_rate": 0.11414,
+      "bridges": 1699,
+      "relay": 1,
+      "relay_rate_puentes": 0.000589,
+      "partition": {
+        "forward_only": 437,
+        "both": 4,
+        "return_only": 1258
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": false
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "dagster",
+      "version": "1.13.31",
+      "N": 809,
+      "E_all": 6076,
+      "dom": "deferred",
+      "phi": 0.9375,
+      "core": 0.8958333333333334,
+      "delta_phi_core": 0.04166666666666663,
+      "delta_obs_jaccard": 0.16096115865701122,
+      "FG_share": 0.9773755656108597,
+      "FR_share": 0.4373286329808069,
+      "cycles_rt_L2_L4": 2873,
+      "runtime_cycles_density": 3.5512978986402968,
+      "links": 55,
+      "relay_links": 8,
+      "relay_rate": 0.145455,
+      "bridges": 166,
+      "relay": 3,
+      "relay_rate_puentes": 0.018072,
+      "partition": {
+        "forward_only": 118,
+        "return_only": 46,
+        "both": 2
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": false
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "databricks-sdk",
+      "version": "0.171.0",
+      "N": 104,
+      "E_all": 254,
+      "dom": "deferred",
+      "phi": 0.3333333333333333,
+      "core": 0.4,
+      "delta_phi_core": -0.06666666666666671,
+      "delta_obs_jaccard": 0.03937007874015752,
+      "FG_share": 0.75,
+      "FR_share": 0.2727272727272727,
+      "cycles_rt_L2_L4": 8,
+      "runtime_cycles_density": 0.07692307692307693,
+      "links": 5,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 6,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "forward_only": 3,
+        "return_only": 2,
+        "both": 1
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "dbt-core",
+      "version": "1.12.7",
+      "N": 231,
+      "E_all": 1151,
+      "dom": "deferred",
+      "phi": 0.8571428571428571,
+      "core": 0.925,
+      "delta_phi_core": -0.06785714285714295,
+      "delta_obs_jaccard": 0.04083405734144219,
+      "FG_share": 0.9893048128342246,
+      "FR_share": 0.06030150753768844,
+      "cycles_rt_L2_L4": 187,
+      "runtime_cycles_density": 0.8095238095238095,
+      "links": 71,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 97,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "forward_only": 58,
+        "return_only": 33,
+        "both": 6
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "gradio",
+      "version": "6.32.0",
+      "N": 182,
+      "E_all": 782,
+      "dom": "deferred",
+      "phi": 0.6825842696629213,
+      "core": 0.02127659574468085,
+      "delta_phi_core": 0.6613076739182404,
+      "delta_obs_jaccard": 0.15345268542199486,
+      "FG_share": 0.8770402611534276,
+      "FR_share": 0.3301749271137026,
+      "cycles_rt_L2_L4": 919,
+      "runtime_cycles_density": 5.049450549450549,
+      "links": 90,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 96,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "forward_only": 75,
+        "return_only": 19,
+        "both": 2
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "httpx",
+      "version": "0.29.0",
+      "N": 23,
+      "E_all": 87,
+      "dom": "type",
+      "phi": 0.0,
+      "core": 0.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": 0.0,
+      "FR_share": 0.972972972972973,
+      "cycles_rt_L2_L4": 1,
+      "runtime_cycles_density": 0.043478260869565216,
+      "links": 6,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 8,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "return_only": 3,
+        "forward_only": 5
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "huggingface_hub",
+      "version": "2.5.0",
+      "N": 182,
+      "E_all": 676,
+      "dom": "type",
+      "phi": 0.0,
+      "core": 0.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": 0.0,
+      "FR_share": 0.9393939393939394,
+      "cycles_rt_L2_L4": 8,
+      "runtime_cycles_density": 0.04395604395604396,
+      "links": 76,
+      "relay_links": 13,
+      "relay_rate": 0.171053,
+      "bridges": 67,
+      "relay": 1,
+      "relay_rate_puentes": 0.014925,
+      "partition": {
+        "forward_only": 43,
+        "return_only": 23,
+        "both": 1
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": false
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "jupyter_server",
+      "version": "2.21.1",
+      "N": 88,
+      "E_all": 175,
+      "dom": "deferred",
+      "phi": 1.0,
+      "core": 1.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.07999999999999996,
+      "FG_share": 1.0,
+      "FR_share": 0.6086956521739131,
+      "cycles_rt_L2_L4": 9,
+      "runtime_cycles_density": 0.10227272727272728,
+      "links": 10,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 12,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "return_only": 5,
+        "forward_only": 5,
+        "both": 2
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "mlflow",
+      "version": "3.18.0",
+      "N": 1315,
+      "E_all": 6871,
+      "dom": "deferred",
+      "phi": 0.25170068027210885,
+      "core": 0.15566037735849056,
+      "delta_phi_core": 0.09604030291361829,
+      "delta_obs_jaccard": 0.11366613302284967,
+      "FG_share": 0.9056603773584906,
+      "FR_share": 0.07239459029435164,
+      "cycles_rt_L2_L4": 1166,
+      "runtime_cycles_density": 0.8866920152091254,
+      "links": 275,
+      "relay_links": 39,
+      "relay_rate": 0.141818,
+      "bridges": 376,
+      "relay": 13,
+      "relay_rate_puentes": 0.034574,
+      "partition": {
+        "forward_only": 245,
+        "return_only": 125,
+        "both": 6
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": false
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "openai",
+      "version": "3.61.0",
+      "N": 2078,
+      "E_all": 7984,
+      "dom": "type",
+      "phi": 0.0,
+      "core": 0.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": 0.0,
+      "FR_share": 0.9112627986348123,
+      "cycles_rt_L2_L4": 26,
+      "runtime_cycles_density": 0.012512030798845043,
+      "links": 452,
+      "relay_links": 2,
+      "relay_rate": 0.004425,
+      "bridges": 1154,
+      "relay": 1,
+      "relay_rate_puentes": 0.000867,
+      "partition": {
+        "forward_only": 422,
+        "return_only": 726,
+        "both": 6
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "pinecone",
+      "version": "10.3.0",
+      "N": 203,
+      "E_all": 889,
+      "dom": "type",
+      "phi": 0.0,
+      "core": 0.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": 0.0,
+      "FR_share": 0.9069767441860465,
+      "cycles_rt_L2_L4": 4,
+      "runtime_cycles_density": 0.019704433497536946,
+      "links": 54,
+      "relay_links": 29,
+      "relay_rate": 0.537037,
+      "bridges": 48,
+      "relay": 3,
+      "relay_rate_puentes": 0.0625,
+      "partition": {
+        "forward_only": 25,
+        "return_only": 21,
+        "both": 2
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": false
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "prefect",
+      "version": "3.9.6",
+      "N": 866,
+      "E_all": 3230,
+      "dom": "deferred",
+      "phi": 0.9829059829059829,
+      "core": 0.9466666666666667,
+      "delta_phi_core": 0.0362393162393162,
+      "delta_obs_jaccard": 0.17616099071207425,
+      "FG_share": 0.9906103286384976,
+      "FR_share": 0.5731462925851704,
+      "cycles_rt_L2_L4": 426,
+      "runtime_cycles_density": 0.49191685912240185,
+      "links": 165,
+      "relay_links": 14,
+      "relay_rate": 0.084848,
+      "bridges": 211,
+      "relay": 5,
+      "relay_rate_puentes": 0.023697,
+      "partition": {
+        "forward_only": 131,
+        "return_only": 76,
+        "both": 4
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "sentry-sdk",
+      "version": "3.0.2",
+      "N": 201,
+      "E_all": 995,
+      "dom": "type",
+      "phi": 0.0,
+      "core": 0.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": 0.0,
+      "FR_share": 0.5341614906832298,
+      "cycles_rt_L2_L4": 75,
+      "runtime_cycles_density": 0.373134328358209,
+      "links": 15,
+      "relay_links": 6,
+      "relay_rate": 0.4,
+      "bridges": 23,
+      "relay": 2,
+      "relay_rate_puentes": 0.086957,
+      "partition": {
+        "forward_only": 18,
+        "return_only": 5
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "sqlalchemy",
+      "version": "2.1.9",
+      "N": 258,
+      "E_all": 2455,
+      "dom": "type",
+      "phi": 0.0,
+      "core": 0.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": 0.0,
+      "FR_share": 0.983639315598851,
+      "cycles_rt_L2_L4": 131,
+      "runtime_cycles_density": 0.5077519379844961,
+      "links": 8,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 28,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "forward_only": 24,
+        "return_only": 4
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "stripe",
+      "version": "17.1.0",
+      "N": 1661,
+      "E_all": 8406,
+      "dom": "type",
+      "phi": 0.0,
+      "core": 0.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": 0.0,
+      "FR_share": 0.9914507079882448,
+      "cycles_rt_L2_L4": 64,
+      "runtime_cycles_density": 0.03853100541842264,
+      "links": 740,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 939,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "forward_only": 399,
+        "return_only": 540
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "twilio",
+      "version": "9.13.0",
+      "N": 774,
+      "E_all": 4869,
+      "dom": "deferred",
+      "phi": 1.0,
+      "core": 1.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.012939001848428888,
+      "FG_share": 1.0,
+      "FR_share": 0.23300970873786409,
+      "cycles_rt_L2_L4": 79,
+      "runtime_cycles_density": 0.1020671834625323,
+      "links": 406,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 568,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "return_only": 5,
+        "forward_only": 560,
+        "both": 3
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "uvicorn",
+      "version": "0.55.0",
+      "N": 46,
+      "E_all": 109,
+      "dom": "type",
+      "phi": 0.0,
+      "core": 0.0,
+      "delta_phi_core": 0.0,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": 0.0,
+      "FR_share": 0.9090909090909091,
+      "cycles_rt_L2_L4": 1,
+      "runtime_cycles_density": 0.021739130434782608,
+      "links": 47,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 13,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "return_only": 7,
+        "forward_only": 6
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "wandb",
+      "version": "0.31.2",
+      "N": 571,
+      "E_all": 2125,
+      "dom": "deferred",
+      "phi": 0.5918367346938775,
+      "core": 0.18,
+      "delta_phi_core": 0.41183673469387755,
+      "delta_obs_jaccard": 0.1981176470588235,
+      "FG_share": 0.5518207282913166,
+      "FR_share": 0.47032640949554894,
+      "cycles_rt_L2_L4": 357,
+      "runtime_cycles_density": 0.6252189141856392,
+      "links": 133,
+      "relay_links": 28,
+      "relay_rate": 0.210526,
+      "bridges": 142,
+      "relay": 8,
+      "relay_rate_puentes": 0.056338,
+      "partition": {
+        "forward_only": 96,
+        "both": 5,
+        "return_only": 41
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    }
+  ],
+  "paquetes_no_estimables": [
+    {
+      "id": "celery",
+      "version": "5.7.0",
+      "N": 161,
+      "E_all": 595,
+      "dom": "deferred",
+      "phi": null,
+      "core": 0.0,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": 0.09411764705882353,
+      "FG_share": 1.0,
+      "FR_share": 0.7254901960784313,
+      "cycles_rt_L2_L4": 14,
+      "runtime_cycles_density": 0.08695652173913043,
+      "links": 43,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 47,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "return_only": 21,
+        "forward_only": 25,
+        "both": 1
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "cohere",
+      "version": "7.3.2",
+      "N": 361,
+      "E_all": 1421,
+      "dom": "type",
+      "phi": null,
+      "core": 0.0,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": null,
+      "FR_share": 1.0,
+      "cycles_rt_L2_L4": 0,
+      "runtime_cycles_density": 0.0,
+      "links": 13,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 12,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "forward_only": 6,
+        "return_only": 6
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "fastapi",
+      "version": "0.165.0",
+      "N": 54,
+      "E_all": 128,
+      "dom": "ninguna",
+      "phi": null,
+      "core": null,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": null,
+      "FG_share": 0.0,
+      "FR_share": 0.23076923076923078,
+      "cycles_rt_L2_L4": 10,
+      "runtime_cycles_density": 0.18518518518518517,
+      "links": 8,
+      "relay_links": 3,
+      "relay_rate": 0.375,
+      "bridges": 8,
+      "relay": 1,
+      "relay_rate_puentes": 0.125,
+      "partition": {
+        "forward_only": 4,
+        "return_only": 4
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "mercadopago",
+      "version": "3.6.1",
+      "N": 69,
+      "E_all": 113,
+      "dom": "ninguna",
+      "phi": null,
+      "core": null,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": null,
+      "FG_share": null,
+      "FR_share": null,
+      "cycles_rt_L2_L4": 0,
+      "runtime_cycles_density": 0.0,
+      "links": 0,
+      "relay_links": 0,
+      "relay_rate": null,
+      "bridges": 0,
+      "relay": 0,
+      "relay_rate_puentes": null,
+      "partition": {},
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "nbconvert",
+      "version": "7.17.2",
+      "N": 72,
+      "E_all": 121,
+      "dom": "ninguna",
+      "phi": null,
+      "core": null,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": null,
+      "FG_share": 0.0,
+      "FR_share": 0.0,
+      "cycles_rt_L2_L4": 1,
+      "runtime_cycles_density": 0.013888888888888888,
+      "links": 2,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 2,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "both": 2
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "qdrant-client",
+      "version": "1.20.0",
+      "N": 106,
+      "E_all": 311,
+      "dom": "type",
+      "phi": null,
+      "core": 0.0,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": null,
+      "FR_share": 1.0,
+      "cycles_rt_L2_L4": 0,
+      "runtime_cycles_density": 0.0,
+      "links": 110,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 20,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "return_only": 10,
+        "forward_only": 10
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "safetensors",
+      "version": "0.8.0",
+      "N": 7,
+      "E_all": 6,
+      "dom": "ninguna",
+      "phi": null,
+      "core": null,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": null,
+      "FG_share": null,
+      "FR_share": null,
+      "cycles_rt_L2_L4": 0,
+      "runtime_cycles_density": 0.0,
+      "links": 0,
+      "relay_links": 0,
+      "relay_rate": null,
+      "bridges": 0,
+      "relay": 0,
+      "relay_rate_puentes": null,
+      "partition": {},
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "starlette",
+      "version": "1.10.0",
+      "N": 36,
+      "E_all": 133,
+      "dom": "type",
+      "phi": null,
+      "core": 0.0,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": 0.0,
+      "FG_share": null,
+      "FR_share": 1.0,
+      "cycles_rt_L2_L4": 0,
+      "runtime_cycles_density": 0.0,
+      "links": 5,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 9,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "return_only": 3,
+        "forward_only": 6
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "tokenizers",
+      "version": "0.23.3",
+      "N": 16,
+      "E_all": 42,
+      "dom": "ninguna",
+      "phi": null,
+      "core": null,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": null,
+      "FG_share": 0.0,
+      "FR_share": 0.0,
+      "cycles_rt_L2_L4": 6,
+      "runtime_cycles_density": 0.375,
+      "links": 16,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 12,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "both": 2,
+        "forward_only": 5,
+        "return_only": 5
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    },
+    {
+      "id": "tornado",
+      "version": "6.6.1",
+      "N": 76,
+      "E_all": 386,
+      "dom": "deferred",
+      "phi": null,
+      "core": 0.0,
+      "delta_phi_core": null,
+      "delta_obs_jaccard": 0.033678756476683946,
+      "FG_share": 1.0,
+      "FR_share": 0.0,
+      "cycles_rt_L2_L4": 13,
+      "runtime_cycles_density": 0.17105263157894737,
+      "links": 4,
+      "relay_links": 0,
+      "relay_rate": 0.0,
+      "bridges": 5,
+      "relay": 0,
+      "relay_rate_puentes": 0.0,
+      "partition": {
+        "return_only": 1,
+        "forward_only": 4
+      },
+      "checks": {
+        "terminal_equals_c2_zero": true,
+        "c2_implies_forward_only": true,
+        "r_implies_terminal": true,
+        "n_bridges_matches_fast_puentes": true,
+        "links_relay_equiv_no_terminal": true,
+        "links_endpoints_existen": true,
+        "todo_ok": true
+      },
+      "verificacion_ref": {
+        "N_match": true,
+        "E_match": true,
+        "cuenta_match": true
+      }
+    }
+  ],
+  "hallazgos_puentes": {
+    "paquetes_con_check_fallido": {
+      "anthropic": {
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false
+      },
+      "dagster": {
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false
+      },
+      "huggingface_hub": {
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false
+      },
+      "mlflow": {
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false
+      },
+      "pinecone": {
+        "c2_implies_forward_only": false,
+        "r_implies_terminal": false
+      }
+    },
+    "checks_resumen": {
+      "terminal_equals_c2_zero": {
+        "true": 29,
+        "total": 29
+      },
+      "c2_implies_forward_only": {
+        "true": 24,
+        "total": 29
+      },
+      "r_implies_terminal": {
+        "true": 24,
+        "total": 29
+      },
+      "n_bridges_matches_fast_puentes": {
+        "true": 29,
+        "total": 29
+      },
+      "links_relay_equiv_no_terminal": {
+        "true": 29,
+        "total": 29
+      },
+      "links_endpoints_existen": {
+        "true": 29,
+        "total": 29
+      }
+    },
+    "verificacion_ref_todas_ok": 29,
+    "puentes_totales": 5780,
+    "relevos_puente_totales": 38,
+    "enlaces_totales": 3399,
+    "relevos_enlace_totales": 209,
+    "relevos_por_lado": {
+      "forward_only": 29,
+      "return_only": 7,
+      "both": 2,
+      "neither": 0
+    }
+  }
+}

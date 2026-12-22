@@ -1,0 +1,31 @@
+wheels medidos: 29 (sin enlaces: 2)
+estimables (phi y relay_rate definidos): 19 (deferred=10, type=9, ninguna=0)
+
+id                 dom           phi links relL   rateL    br relB   rateB
+mlflow             deferred   0.2517   275   39  0.1418   376   13  0.0346
+databricks-sdk     deferred   0.3333     5    0  0.0000     6    0  0.0000
+wandb              deferred   0.5918   133   28  0.2105   142    8  0.0563
+gradio             deferred   0.6826    90    0  0.0000    96    0  0.0000
+dbt-core           deferred   0.8571    71    0  0.0000    97    0  0.0000
+aiohttp            deferred   0.9170     3    0  0.0000    12    0  0.0000
+dagster            deferred   0.9375    55    8  0.1455   166    3  0.0181
+prefect            deferred   0.9829   165   14  0.0848   211    5  0.0237
+jupyter_server     deferred   1.0000    10    0  0.0000    12    0  0.0000
+twilio             deferred   1.0000   406    0  0.0000   568    0  0.0000
+anthropic          type       0.0000   587   67  0.1141  1699    1  0.0006
+httpx              type       0.0000     6    0  0.0000     8    0  0.0000
+huggingface_hub    type       0.0000    76   13  0.1711    67    1  0.0149
+openai             type       0.0000   452    2  0.0044  1154    1  0.0009
+pinecone           type       0.0000    54   29  0.5370    48    3  0.0625
+sentry-sdk         type       0.0000    15    6  0.4000    23    2  0.0870
+sqlalchemy         type       0.0000     8    0  0.0000    28    0  0.0000
+stripe             type       0.0000   740    0  0.0000   939    0  0.0000
+uvicorn            type       0.0000    47    0  0.0000    13    0  0.0000
+
+F1 deferred: rho=-0.26709822802600947 n=10 p_perm=0.44658553414465857 -> falsador=False
+F1 pooled:   rho=-0.2447938070121176 n=19 p_perm=0.3074269257307427 -> falsador=False
+secundaria puentes deferred: {"n": 10, "rho_phi_relay_rate_puentes": -0.3355849531608837}
+secundaria puentes pooled: {"n": 19, "rho_phi_relay_rate_puentes": -0.17456607549224779}
+correlaciones deferred: {"rho_core": -0.2807955730529843, "rho_FG_share": -0.1849141578641604, "rho_FR_share": 0.07510676161988109, "rho_cycles_rt_L2_L4": 0.6691329671589406, "rho_runtime_cycles_density": 0.4369847948793081, "rho_delta_obs_jaccard": 0.7852070532987567}
+relevos por lado: {"forward_only": 29, "return_only": 7, "both": 2, "neither": 0}
+checks fallidos: {"anthropic": {"c2_implies_forward_only": false, "r_implies_terminal": false}, "dagster": {"c2_implies_forward_only": false, "r_implies_terminal": false}, "huggingface_hub": {"c2_implies_forward_only": false, "r_implies_terminal": false}, "mlflow": {"c2_implies_forward_only": false, "r_implies_terminal": false}, "pinecone": {"c2_implies_forward_only": false, "r_implies_terminal": false}}
